@@ -21,7 +21,7 @@ export function App() {
 
   // Edit Employee
   const handleEdit = (employee) => {
-    // setEditEmployee(employee);
+    setEditEmployee(employee);
     setEditingId(employee.id);
   };
 
@@ -30,7 +30,6 @@ export function App() {
     setEmployees(employees.filter((emp) => emp.id !== id));
   };
 
-  // In the return statement, we are rendering the EmployeeForm and EmployeeTable components. The EmployeeForm component is responsible for adding and editing employee information, while the EmployeeTable component will display the list of employees. We will pass the addorUpdateEmployee function as a prop to the EmployeeForm component to handle form submissions, and we will also pass the employees array, handleEdit function, and handleDelete function as props to the EmployeeTable component to manage the display and actions for each employee in the table.
   return (
     <div>
       <h1>Employee Management</h1>
